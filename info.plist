@@ -11,6 +11,7 @@
 			<string>------------------------------------</string>
 			<string>7D960FC5-4859-4328-A06B-73A3CF6763E0</string>
 			<string>1201777F-3AC4-4B2A-9A46-C215F891B07A</string>
+			<string>668709D6-206F-4F40-A311-0AE9FC2AA82E</string>
 			<string>------------------------------------</string>
 			<string>240FDD9D-CD49-4917-9003-80A3E1DADFBB</string>
 			<string>B5906021-8E54-4863-A13B-EA46333DB5F2</string>
@@ -26,8 +27,12 @@
 			<string>34CBBD13-CE8E-4601-9968-C2CB0D771CA5</string>
 			<string>2ED94046-DAF7-4C91-8D98-771513BB3804</string>
 			<string>ACFE21E0-902B-45C4-BF54-D137718FF61C</string>
+			<string>9E3A6B3B-365D-4998-B566-2DBFAA51BFF7</string>
 			<string>A373048F-BDEC-458B-8886-79058296C8DC</string>
 			<string>AD51AA2B-09C9-40DE-9720-2FD43C967FA9</string>
+			<string>FFFEA91C-8E63-4406-809E-4B2D69FB62C8</string>
+			<string>5E725632-F877-4D17-96B6-1336E02F81E7</string>
+			<string>27BD2741-DA47-4F92-9956-06D80BE323DB</string>
 			<string>ED8BDE00-5FD7-4E47-84FD-4B971557FD73</string>
 			<string>7F165347-6BF0-458B-AA0B-B8D8496C7607</string>
 			<string>15CE9873-2B79-44C5-8B20-2DA3BBF97E9E</string>
@@ -40,10 +45,10 @@
 			<string>0BD5A07E-5FB3-44A3-991F-ABA04BA632D7</string>
 			<string>7563CED5-5FD8-454C-972C-AC240D549E8B</string>
 			<string>1D0BB312-A029-4A43-A024-EF6C03506CEC</string>
-			<string>E71599F8-CBE4-4D08-BC3F-FC785C5860D0</string>
 			<string>65164339-1174-4EBB-A137-2DC6F8294890</string>
 			<string>C4DD43A2-7E6A-4875-AF86-7EF7963BF83D</string>
 			<string>E9B757B8-B39B-41A9-B7F9-F1B58764E422</string>
+			<string>E8155EF5-6411-407C-AD28-C2222A4BD4E6</string>
 			<string>AC7FD3DD-A904-4B5B-8B02-4D6F04CD8ED5</string>
 			<string>1C172C2C-8785-40FC-B03E-7FF56AC0B266</string>
 			<string>0C96C910-0A83-4AFE-AEF7-1F4882A00233</string>
@@ -53,10 +58,302 @@
 		</array>
 		<key>submenus</key>
 		<dict>
+			<key>27BD2741-DA47-4F92-9956-06D80BE323DB</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>2BD64E44-10DA-4843-AA53-A17CFA9EB559</string>
+					<string>E946D5B5-1B23-48FB-9C5C-E6A6422728FB</string>
+					<string>708370A2-59CB-4334-9BE2-59ED2CD138CF</string>
+					<string>------------------------------------</string>
+					<string>98E2FF3F-CA33-4BA3-B71C-F39D0AEA315A</string>
+					<string>8A544A31-FDE2-4487-8FFC-630C179714EC</string>
+					<string>FE36ACBC-BD5D-4196-815E-EB21AE06D373</string>
+				</array>
+				<key>name</key>
+				<string>Shared Examples</string>
+			</dict>
+			<key>B49319B8-A3C7-4AD8-8176-1A35B46760E1</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>286B3899-8EAC-4690-9FA3-4E38B44953FE</string>
+					<string>28B3B718-FFE7-4C33-AD80-6DE42B819759</string>
+					<string>4A1AE27B-F425-4BFC-BED4-BF08C25D75B7</string>
+					<string>------------------------------------</string>
+					<string>B8E75D18-B15B-47EE-9D64-E0909C6A5A2C</string>
+					<string>B0D85290-859B-4D29-9A54-A411092BCB17</string>
+					<string>A6545BBA-0FE3-45B4-A7C3-9E6742ADECDB</string>
+					<string>D8CDEE13-85E1-48DF-AA9F-B5B1A27E0727</string>
+					<string>------------------------------------</string>
+					<string>AED63482-8740-4621-89BB-5E853249ACF3</string>
+					<string>5FBC2AE3-5FBC-4135-BA99-2A9AA7A812B8</string>
+					<string>876275E5-B18D-41A8-A268-D2C9AED9494B</string>
+					<string>0F42287D-2573-4905-8F5F-1A7C737D47B3</string>
+					<string>------------------------------------</string>
+					<string>FEB0240C-5579-4043-B0A3-665FA937DE52</string>
+					<string>54B30FFC-30D6-48A2-A172-3E66BEA32628</string>
+					<string>------------------------------------</string>
+					<string>3AF1DC11-DA0E-4F38-B0A3-27204411F49B</string>
+				</array>
+				<key>name</key>
+				<string>Spec Types</string>
+			</dict>
+			<key>F3A9B16F-0CA6-4D3C-8598-F1D8B319EAD9</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>42BEC944-F5BC-4A18-8542-FA78F2319A49</string>
+					<string>DDC74CB5-E67F-46E8-8135-20DD8FBC1AFF</string>
+					<string>C9C4142C-6515-494A-A4C9-2777D11E43CC</string>
+				</array>
+				<key>name</key>
+				<string>Responses</string>
+			</dict>
+			<key>78393AA4-AF9B-4A1D-B249-FF21F4705330</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>0BB7E73D-64AF-45B9-9B57-1A8177D88775</string>
+					<string>ED8E1D78-AB12-485B-89F1-4A75273C9376</string>
+					<string>667E98C8-0A0D-43D2-9719-8AA810DE677E</string>
+				</array>
+				<key>name</key>
+				<string>Records</string>
+			</dict>
+			<key>879E3D4A-7109-4276-8715-2D29CDB56B66</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>333E6844-8E39-4A24-9DF2-48A062F3E9B5</string>
+					<string>8CFF70B3-9C28-42F5-95B9-08D74BBFE7BD</string>
+				</array>
+				<key>name</key>
+				<string>Routing</string>
+			</dict>
+			<key>E7E6864B-119D-47C6-9096-9AA29C17AAED</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>B0F90DDE-4E5F-4B68-A484-6026D492BE78</string>
+					<string>383B010F-63B0-4A93-9BEE-9841FC2BBD82</string>
+					<string>26CA4AC6-D7F1-4718-87C7-19759BC2A53A</string>
+					<string>15F394AE-A3C3-4CEF-8FD3-0434B5AF125D</string>
+					<string>------------------------------------</string>
+					<string>DDAD707B-3D25-4273-A68B-BABAB9008923</string>
+					<string>88952E66-EC85-4E7F-8930-BCE99D5E424A</string>
+				</array>
+				<key>name</key>
+				<string>Jobs</string>
+			</dict>
+			<key>2F327179-8546-4221-A799-2CFCB2AFD47C</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>35CA78F6-552C-4FFC-9B0E-9A15154A19A1</string>
+					<string>B365D4AD-20FA-4399-ABBA-8CDE3345A688</string>
+				</array>
+				<key>name</key>
+				<string>Mail</string>
+			</dict>
+			<key>5223BF57-2F95-4D6B-9E74-7CC3FA26FF34</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>CC107B03-11B5-402E-A539-CE6FBDF30E47</string>
+					<string>C85AE258-F2BA-44AD-89D2-D82233A8741C</string>
+					<string>C41E6D2B-FE1C-4864-8E17-55713DD78785</string>
+				</array>
+				<key>name</key>
+				<string>Action Cable</string>
+			</dict>
+			<key>CDD5A56E-7FD3-4685-9327-0BBAA180AB3D</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>876A8301-97A5-4F50-BD7B-86FBBB16EFB1</string>
+				</array>
+				<key>name</key>
+				<string>Action Mailbox</string>
+			</dict>
+			<key>E0CA9A23-1E3B-43E5-8458-8F38E88A03FD</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>E17EB17A-A5A2-4DD3-B231-8F96231516FA</string>
+					<string>CE5A5D66-102B-4F29-B6CF-7888D4F43B0E</string>
+					<string>------------------------------------</string>
+					<string>1B8E5205-A0D5-49CE-A65E-A9700E1DE7F6</string>
+					<string>ED5066A2-829A-4D1B-8EAA-23B152F3C7D2</string>
+					<string>DBC30DFE-C98F-4D0A-A020-0780691444A9</string>
+					<string>77293E19-8575-4A70-A71A-FA86724225D9</string>
+				</array>
+				<key>name</key>
+				<string>Doubles</string>
+			</dict>
+			<key>B26C2CED-0F59-4132-A5B4-518EF5674E73</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>9081A2D8-3D84-4E1E-92FB-41E30B6FEDF7</string>
+					<string>994277A2-32EA-4149-9305-88CBC49C6A83</string>
+					<string>------------------------------------</string>
+					<string>FD521001-4AE0-4C3A-B434-1D03B061CD7C</string>
+					<string>D1F49B15-1EEF-4CEA-81F3-C3ADCE2C9774</string>
+				</array>
+				<key>name</key>
+				<string>Stubs</string>
+			</dict>
+			<key>30194A59-8040-490D-B506-E92EC4EE31A6</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>40D6D05B-6DDA-4B31-AAE1-8178AEC3F7CD</string>
+					<string>4BD7F6E2-0F1E-4F37-B5EC-4FE3659A7728</string>
+				</array>
+				<key>name</key>
+				<string>Constants</string>
+			</dict>
+			<key>FA886AF1-5EA9-4C25-925D-4AFAD9EB6B5F</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>163DEEF6-E0EA-40EA-9D9B-36A6F5387F7A</string>
+					<string>05546362-030E-442C-9F05-2C692FDDB799</string>
+					<string>1B027408-3CA4-41F3-9C0A-0180FE31FE59</string>
+					<string>------------------------------------</string>
+					<string>F631D5A7-CC77-4A10-A610-ED260E5C3F40</string>
+					<string>E2AA9794-32F8-4130-B7B5-99D4990F0970</string>
+					<string>E9E55A3A-3EC9-45AF-8B5A-09A1480F12C0</string>
+					<string>5EAEBABB-F5A8-45F4-B215-C33271527FE2</string>
+					<string>------------------------------------</string>
+					<string>88F9906D-1E90-4745-A1FB-311EA0931FF5</string>
+					<string>C8E7D356-3584-4652-8ED5-4967A8F48DED</string>
+					<string>C851FB72-495F-49A4-AE01-94BD5C05B917</string>
+					<string>3A5A7B8D-6AAD-4595-A25E-790FDD861074</string>
+				</array>
+				<key>name</key>
+				<string>Argument Matchers</string>
+			</dict>
+			<key>C4D3C3D7-50A8-4178-85F5-1CEA9E9BB6B3</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>E4007E20-DB87-4592-9A73-C1906917EB73</string>
+					<string>396E6A14-2D98-4716-8262-AF02AF85907C</string>
+					<string>2355BF2F-3B2F-4B64-84BE-CE80A4505AE3</string>
+					<string>D86F7FA7-5AC1-49B4-A8C5-5D885791E4A3</string>
+				</array>
+				<key>name</key>
+				<string>Equality</string>
+			</dict>
+			<key>5DC40779-6BA8-42D9-96CD-A58DF5279B43</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>8B0E09C2-0C8B-4F77-9952-975637D6F0FB</string>
+					<string>3B16E54A-3803-4F34-819D-149C20A27777</string>
+					<string>3188FA50-6D41-43EE-B344-BD43DF7A527D</string>
+					<string>------------------------------------</string>
+					<string>ADE929A8-34D0-4464-A620-31B62FD51A77</string>
+					<string>D677D410-BB66-4E9B-90A5-2B17790F08D9</string>
+					<string>C4452AB3-96B7-4D9C-9219-6EC7A70F21BD</string>
+				</array>
+				<key>name</key>
+				<string>Truthiness and Types</string>
+			</dict>
+			<key>1A827C92-F23E-45B8-B303-D0E0FD2F95FA</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>0A6DA7D5-C750-47F0-89C9-FBF47FD89433</string>
+					<string>0BAE45A0-0283-4BBE-91B4-965C24EC49B6</string>
+					<string>C13A3C6C-1869-42C6-8E2D-CE3DE57DEEB9</string>
+					<string>5801985F-8325-446B-B68C-0E7403A4DB68</string>
+				</array>
+				<key>name</key>
+				<string>Comparisons</string>
+			</dict>
+			<key>604D87AF-D113-47A8-8D84-1931C18C69E1</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>F72C7AAE-EF1E-4EC1-9A6E-9BA1B90770B7</string>
+					<string>B0883B90-3149-4FC3-B166-49E292286BB8</string>
+					<string>65BC2C9B-D0EE-49A5-B72D-BD5D5719BE85</string>
+					<string>284990B1-F744-4390-8ED5-30A35E8D0100</string>
+					<string>------------------------------------</string>
+					<string>7F180B72-8731-4B72-9DF9-9CB2391F117D</string>
+					<string>25C29C9E-91B7-4CAF-8A2C-7554557E2C69</string>
+					<string>6881EFEF-7E47-46D5-A409-E4076C03C8C0</string>
+				</array>
+				<key>name</key>
+				<string>Strings and Collections</string>
+			</dict>
+			<key>51278889-76AC-4E15-9462-388A5D88A17F</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>8963D017-EF47-492F-B3F6-E5ADBD65C857</string>
+					<string>7115173A-BEDE-4A4C-BA18-9A9471FB2B59</string>
+					<string>532CDA0E-49F3-48F2-B16B-118AE22C0D69</string>
+					<string>9CDFA5B5-ED7A-45D9-BCC8-B0B761834EEB</string>
+					<string>------------------------------------</string>
+					<string>298A4BF6-DCC3-4E19-BAF2-AF3F2BA314F0</string>
+					<string>CB990D92-3EDC-41D8-B2AE-C19334E0BBE0</string>
+				</array>
+				<key>name</key>
+				<string>Objects</string>
+			</dict>
+			<key>9879C3E5-D9A2-4636-A7E0-2A05B6C823F3</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>C99927B7-6E28-41A3-946F-3C8756E40ACA</string>
+					<string>EFED991A-AAD2-4291-AC4D-569B447D8CED</string>
+					<string>------------------------------------</string>
+					<string>3044F917-2714-4DD3-93AF-9D7C2CDDAFCE</string>
+					<string>CD4628D8-4F29-47B3-BADC-67AF8E82440B</string>
+					<string>------------------------------------</string>
+					<string>6B2E4A84-6906-470F-A51E-7114AFCCC953</string>
+					<string>60E26417-D7D3-485C-8121-EBA80621785F</string>
+					<string>------------------------------------</string>
+					<string>47C09F48-A0D7-4AAA-890E-062D6138A221</string>
+					<string>B7E1B394-116C-4BFF-8D51-5E6732E09AFE</string>
+					<string>DE16DDD3-D097-455A-990E-4FF4DC19EA99</string>
+					<string>4EECDA26-EAD0-4CA1-9F3E-8671859C001F</string>
+				</array>
+				<key>name</key>
+				<string>Blocks</string>
+			</dict>
+			<key>301F3FAA-A3FA-4978-9404-806ADE5BFADE</key>
+			<dict>
+				<key>items</key>
+				<array>
+					<string>2CDCEE0E-6A72-4A22-8D43-98580FC1BAFC</string>
+					<string>C11F1F4F-00E2-4561-AF42-8A33670E8F00</string>
+					<string>------------------------------------</string>
+					<string>F80F089F-FFFD-4D9E-9011-22B01C19908C</string>
+					<string>E8569B67-BAD5-41FC-B877-82E916145735</string>
+					<string>1348F14E-59B3-4D04-8F91-7D24E144D03F</string>
+					<string>3F543B97-D9F1-4084-A8B7-7E48992D4986</string>
+					<string>81C64218-6F43-47DF-B870-51944072C535</string>
+				</array>
+				<key>name</key>
+				<string>Composition</string>
+			</dict>
 			<key>057F2FA2-7958-4432-8ACD-26486D0CFD09</key>
 			<dict>
 				<key>items</key>
 				<array>
+					<string>F3A9B16F-0CA6-4D3C-8598-F1D8B319EAD9</string>
+					<string>78393AA4-AF9B-4A1D-B249-FF21F4705330</string>
+					<string>879E3D4A-7109-4276-8715-2D29CDB56B66</string>
+					<string>E7E6864B-119D-47C6-9096-9AA29C17AAED</string>
+					<string>2F327179-8546-4221-A799-2CFCB2AFD47C</string>
+					<string>5223BF57-2F95-4D6B-9E74-7CC3FA26FF34</string>
+					<string>CDD5A56E-7FD3-4685-9327-0BBAA180AB3D</string>
+					<string>------------------------------------</string>
 					<string>9605BD4A-93E5-4D57-99FB-D8844D40F183</string>
 					<string>------------------------------------</string>
 					<string>0A118507-983C-4441-8B00-73AF7E931FC5</string>
@@ -117,6 +414,10 @@
 					<string>65B85B0D-26FC-4A08-8D6A-7BF00AA787FC</string>
 					<string>2CC293EE-496A-4B66-928C-332DDCBEE884</string>
 					<string>ED3A9BE5-8695-44FF-9B6B-A7FF4C13727C</string>
+					<string>------------------------------------</string>
+					<string>71111A2F-2D18-43EA-A629-D9CBC9182446</string>
+					<string>7AED962B-3F23-4836-ACA1-5D6E5A0582C7</string>
+					<string>894A7332-B61E-4C2D-B5F6-BD875E20CBF9</string>
 				</array>
 				<key>name</key>
 				<string>Responses</string>
@@ -137,6 +438,18 @@
 			<dict>
 				<key>items</key>
 				<array>
+					<string>C4D3C3D7-50A8-4178-85F5-1CEA9E9BB6B3</string>
+					<string>5DC40779-6BA8-42D9-96CD-A58DF5279B43</string>
+					<string>1A827C92-F23E-45B8-B303-D0E0FD2F95FA</string>
+					<string>604D87AF-D113-47A8-8D84-1931C18C69E1</string>
+					<string>51278889-76AC-4E15-9462-388A5D88A17F</string>
+					<string>9879C3E5-D9A2-4636-A7E0-2A05B6C823F3</string>
+					<string>301F3FAA-A3FA-4978-9404-806ADE5BFADE</string>
+					<string>------------------------------------</string>
+					<string>3F99698A-AE46-4386-8F7B-A8EC390EE97A</string>
+					<string>D58C2363-043E-426D-BE7C-B37EEA7336A0</string>
+					<string>084A99D2-9D6E-44DF-8470-BBF2D08B186B</string>
+					<string>------------------------------------</string>
 					<string>39D9450A-F5A8-414D-9510-DEE33CA58354</string>
 					<string>9753600C-6F28-4017-A1B4-F5DD102A872D</string>
 					<string>469C9864-5F9D-4FBB-BB65-B31408572FD4</string>
@@ -149,6 +462,10 @@
 			<dict>
 				<key>items</key>
 				<array>
+					<string>0AD940C2-6D7A-457C-B6A6-9FD8FA4E6B32</string>
+					<string>CFAF100A-D058-4228-9CAB-06F468CA2839</string>
+					<string>33FB7CE9-E8D3-40DC-A0FD-263E7E7E5B24</string>
+					<string>------------------------------------</string>
 					<string>0A7E08E5-4756-49BA-B015-FB3A4D11EA45</string>
 					<string>4CBCCACF-D6DA-49A6-9A8E-EC2F9CD15E94</string>
 					<string>3F3E8066-8C1A-40D1-85C7-9DC18C6A34BA</string>
@@ -161,9 +478,9 @@
 				<key>items</key>
 				<array>
 					<string>DAD2B74D-2105-42B0-9FC5-466F3B3D0DB7</string>
+					<string>0D4E14DE-75AC-4E6D-8F50-310EDACCB150</string>
 					<string>------------------------------------</string>
-					<string>57374EB7-6CCE-4281-97A7-289905315351</string>
-					<string>FC8C2948-3653-41B3-965A-5D0B7C64CB41</string>
+					<string>B49319B8-A3C7-4AD8-8176-1A35B46760E1</string>
 					<string>0ED99C84-1F7B-471E-BB88-B59C5D08FA6B</string>
 					<string>------------------------------------</string>
 					<string>057F2FA2-7958-4432-8ACD-26486D0CFD09</string>
@@ -192,10 +509,15 @@
 				<key>items</key>
 				<array>
 					<string>AA3D9F87-FE8F-4808-A732-F368CCB9DED6</string>
+					<string>E0CA9A23-1E3B-43E5-8458-8F38E88A03FD</string>
 					<string>------------------------------------</string>
 					<string>8FC76AC7-715E-4432-BFAE-020862F3E080</string>
+					<string>B26C2CED-0F59-4132-A5B4-518EF5674E73</string>
 					<string>9CAF7166-4897-4159-837D-E9F2BDA77751</string>
 					<string>52DCA708-EFE0-4376-8DBE-EF9101835C79</string>
+					<string>------------------------------------</string>
+					<string>FA886AF1-5EA9-4C25-925D-4AFAD9EB6B5F</string>
+					<string>30194A59-8040-490D-B506-E92EC4EE31A6</string>
 				</array>
 				<key>name</key>
 				<string>Mocks</string>
@@ -204,14 +526,17 @@
 			<dict>
 				<key>items</key>
 				<array>
+					<string>D08817C4-9026-4E03-8709-1770CB2A00AE</string>
 					<string>695ECDF3-FEFC-4702-AF71-641E64017907</string>
 					<string>85E6D1EE-74A4-4B4A-8A00-942B788FF599</string>
+					<string>3FB2503C-CDBA-4D9E-9022-495AEAC519E2</string>
 					<string>1A3662E4-DB9D-4F29-8E42-984755A419FA</string>
 					<string>------------------------------------</string>
 					<string>F2FDA911-B713-4788-81BF-EF33E9A4FB26</string>
 					<string>------------------------------------</string>
 					<string>9A891C8D-4285-4C7D-BA03-6CA50A89F9C0</string>
-					<string>D5E64C38-9CBC-4825-9A66-5718DA91AAD6</string>
+					<string>------------------------------------</string>
+					<string>AD2644AF-FED9-40B6-99B8-D5E7153D32F8</string>
 				</array>
 				<key>name</key>
 				<string>Receive Counts</string>
