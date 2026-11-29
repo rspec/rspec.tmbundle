@@ -3,14 +3,14 @@
 <plist version="1.0">
 <dict>
 	<key>content</key>
-	<string>mock_model(${1:model})$0</string>
+	<string>respond_to(:${1:message})${2:.with(${3:1}).arguments}</string>
 	<key>name</key>
-	<string>mock_model</string>
+	<string>respond_to</string>
 	<key>scope</key>
 	<string>source.ruby.rspec</string>
 	<key>tabTrigger</key>
-	<string>mm</string>
+	<string>respond_to</string>
 	<key>uuid</key>
-	<string>E71599F8-CBE4-4D08-BC3F-FC785C5860D0</string>
+	<string>7115173A-BEDE-4A4C-BA18-9A9471FB2B59</string>
 </dict>
 </plist>
